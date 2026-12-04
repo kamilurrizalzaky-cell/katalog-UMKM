@@ -1,0 +1,52 @@
+import type { Merchant } from '../types/merchant';
+
+export const merchants: Merchant[] = [
+  {
+    id: 1,
+    name: 'Toko Plastik & Bahan Kue Berkah',
+    city: 'Yogyakarta',
+    tier: 'verified',
+    rating: 4.9,
+    is_open: true,
+    min_order: 50000,
+    promo_text: 'Diskon 10% min. belanja 50rb',
+  },
+  {
+    id: 2,
+    name: 'Kopi Nusantara Roastery',
+    city: 'Bandung',
+    tier: 'unggulan',
+    rating: 4.7,
+    is_open: true,
+    min_order: 0,
+    promo_text: 'Gratis ongkir area kota',
+  },
+  {
+    id: 3,
+    name: 'Keripik Tempe Bu Sari',
+    city: 'Malang',
+    tier: 'reguler',
+    rating: 3.8,
+    is_open: false,
+    min_order: 20000,
+  },
+  {
+    id: 4,
+    name: 'Batik Tulis Sekar Jagad',
+    city: 'Surakarta',
+    tier: 'verified',
+    rating: 4.8,
+    is_open: true,
+    min_order: 100000,
+  },
+  {
+    id: 5,
+    name: 'Sambal Roa Manado Asli',
+    city: 'Manado',
+    tier: 'unggulan',
+    rating: 4.3,
+    is_open: false,
+    min_order: 35000,
+    promo_text: 'Beli 3 botol gratis 1 pouch kecil',
+  },
+];
