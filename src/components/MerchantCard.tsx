@@ -2,6 +2,7 @@ import type { Merchant, MerchantTier } from '../types/merchant';
 import { formatMinOrder } from '../utils/merchantFormat';
 import { StatusBadge } from './StatusBadge';
 
+
 interface MerchantCardProps {
   merchant: Merchant;
 }
@@ -44,6 +45,10 @@ export function MerchantCard({ merchant }: MerchantCardProps) {
       {merchant.promo_text && (
         <div className="promo-box">🎁 {merchant.promo_text}</div>
       )}
+
+      <p className="product-sku">
+        <small>kode SKU: {merchant.sku}</small>
+      </p>
     </article>
   );
 }

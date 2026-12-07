@@ -3,6 +3,7 @@ import type { Merchant } from '../types/merchant';
 export const merchants: Merchant[] = [
   {
     id: 1,
+    sku: 'TKO-001',
     name: 'Toko Plastik & Bahan Kue Berkah',
     city: 'Yogyakarta',
     tier: 'verified',
@@ -13,6 +14,7 @@ export const merchants: Merchant[] = [
   },
   {
     id: 2,
+    sku: 'KPI-002',
     name: 'Kopi Nusantara Roastery',
     city: 'Bandung',
     tier: 'unggulan',
@@ -23,6 +25,7 @@ export const merchants: Merchant[] = [
   },
   {
     id: 3,
+    sku: 'KRPK-003',
     name: 'Keripik Tempe Bu Sari',
     city: 'Malang',
     tier: 'reguler',
@@ -32,6 +35,7 @@ export const merchants: Merchant[] = [
   },
   {
     id: 4,
+    sku: 'BTK003',
     name: 'Batik Tulis Sekar Jagad',
     city: 'Surakarta',
     tier: 'verified',
@@ -41,6 +45,7 @@ export const merchants: Merchant[] = [
   },
   {
     id: 5,
+    sku: 'SMBL-004',
     name: 'Sambal Roa Manado Asli',
     city: 'Manado',
     tier: 'unggulan',

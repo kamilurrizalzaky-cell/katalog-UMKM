@@ -1,5 +1,6 @@
 import { merchants } from './data/merchants';
 import { MerchantList } from './components/MerchantList';
+import ProdukCounter from './components/ProductCounter';
 
 export function App() {
   return (
@@ -9,6 +10,7 @@ export function App() {
       <section className="merchant-section">
         <h2>Direktori Mitra UMKM</h2>
         <MerchantList merchants={merchants} />
+        <ProdukCounter/>
       </section>
     </main>
   );
